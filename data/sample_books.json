@@ -1,0 +1,6 @@
+[
+  {"bookId": "B101", "title": "The Little Prince", "author": "Antoine de Saint-Exupery", "copies": 2},
+  {"bookId": "B102", "title": "Clean Code", "author": "Robert C. Martin", "copies": 1},
+  {"bookId": "B103", "title": "Dune", "author": "Frank Herbert", "copies": 3},
+  {"bookId": "B104", "title": "Python Crash Course", "author": "Eric Matthes", "copies": 0}
+]
